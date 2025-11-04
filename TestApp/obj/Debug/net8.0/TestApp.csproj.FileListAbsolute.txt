@@ -1,0 +1,14 @@
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/bin/Debug/net8.0/TestApp
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/bin/Debug/net8.0/TestApp.deps.json
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/bin/Debug/net8.0/TestApp.runtimeconfig.json
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/bin/Debug/net8.0/TestApp.dll
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/bin/Debug/net8.0/TestApp.pdb
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.AssemblyInfoInputs.cache
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.AssemblyInfo.cs
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.csproj.CoreCompileInputs.cache
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.dll
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/refint/TestApp.dll
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.pdb
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/TestApp.genruntimeconfig.cache
+/Users/voitovych_bohdan/Documents/TestApp/TestApp/obj/Debug/net8.0/ref/TestApp.dll
